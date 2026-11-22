@@ -2,12 +2,24 @@ export type PortfolioItem = {
   slug: string;
   title: { en: string; es: string };
   eyebrow: { en: string; es: string };
-  reelUrl: string;
+  reelUrl?: string;
+  brand?: string;
+  collaborationType?: 'gifted' | 'paid';
   videoSrc?: string;
   poster?: string;
 };
 
 export const portfolio: PortfolioItem[] = [
+  {
+    slug: 'clever-fox-play',
+    title: { en: 'Preschool Activity Book', es: 'Libro de actividades preescolares' },
+    eyebrow: { en: 'Motherhood · Product demo', es: 'Maternidad · Demostración de producto' },
+    brand: 'Clever Fox Play',
+    collaborationType: 'gifted',
+    reelUrl: 'https://www.instagram.com/reel/DfyQJDXo46r/?utm_source=ig_web_copy_link&obrf=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==',
+    videoSrc: '/videos/clever-fox-play.mp4',
+    poster: '/images/posters/clever-fox-play.jpg',
+  },
     {
     slug: 'yuca-waffles',
     title: {
