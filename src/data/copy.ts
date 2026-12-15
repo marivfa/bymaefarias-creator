@@ -14,7 +14,7 @@ export const copy = {
     },
     work: { eyebrow: 'Selected Work — Collaborations & Spec Samples', sub: 'Brand collaborations and independently created content samples.', filters: { all: 'All', food: 'Food', 'motherhood-lifestyle': 'Motherhood & Lifestyle', 'travel-hospitality': 'Travel & Hospitality' }, original: 'View original Reel' },
     performance: { eyebrow: 'ORGANIC PERFORMANCE · TOP-PERFORMING REEL', title: 'Storytelling that people shared.', original: 'View original Reel' },
-    services: { eyebrow: 'WAYS WE CAN WORK TOGETHER', title: 'Brands that fit real life.', items: ['Brand Integrations', 'Sponsored Content', 'UGC & Brand Assets'] },
+    services: { eyebrow: 'WAYS WE CAN WORK TOGETHER', title: 'Brands that fit real life.', items: ['UGC & Brand Assets','Brand Integrations', 'Sponsored Content'] },
     about: {
       eyebrow: 'ABOUT',
       title: "Hi, I’m Mari.",
@@ -47,7 +47,7 @@ export const copy = {
     },
     work: { eyebrow: 'Trabajos seleccionados — Colaboraciones y muestras creativas', sub: 'Colaboraciones con marcas y muestras de contenido creadas de forma independiente.', filters: { all: 'Todo', food: 'Comida', 'motherhood-lifestyle': 'Maternidad y lifestyle', 'travel-hospitality': 'Viajes y hospitalidad' }, original: 'Ver Reel original' },
     performance: { eyebrow: 'RENDIMIENTO ORGÁNICO · REEL DESTACADO', title: 'Una historia que la gente quiso compartir.', original: 'Ver Reel original' },
-    services: { eyebrow: 'FORMAS DE COLABORAR', title: 'Marcas que encajan en la vida real.', items: ['Integraciones de marca', 'Contenido patrocinado', 'UGC & Brand Assets'] },
+    services: { eyebrow: 'FORMAS DE COLABORAR', title: 'Marcas que encajan en la vida real.', items: ['UGC & Brand Assets','Integraciones de marca', 'Contenido patrocinado'] },
     about: {
       eyebrow: 'SOBRE MÍ',
       title: 'Hola, soy Mari.',
