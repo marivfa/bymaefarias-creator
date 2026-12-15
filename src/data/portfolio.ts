@@ -1,5 +1,9 @@
+export type PortfolioCategory = 'food' | 'motherhood-lifestyle' | 'travel-hospitality';
+
 export type PortfolioItem = {
   slug: string;
+  category: PortfolioCategory;
+  contentLanguage?: 'en' | 'es';
   title: { en: string; es: string };
   eyebrow: { en: string; es: string };
   reelUrl?: string;
@@ -12,6 +16,7 @@ export type PortfolioItem = {
 export const portfolio: PortfolioItem[] = [
   {
     slug: 'clever-fox-play',
+    category: 'motherhood-lifestyle',
     title: { en: 'Preschool Activity Book', es: 'Libro de actividades preescolares' },
     eyebrow: { en: 'Motherhood · Product demo', es: 'Maternidad · Demostración de producto' },
     brand: 'Clever Fox Play',
@@ -20,8 +25,19 @@ export const portfolio: PortfolioItem[] = [
     videoSrc: '/videos/clever-fox-play.mp4',
     poster: '/images/posters/clever-fox-play.jpg',
   },
+  {
+    slug: 'caribbean-getaway',
+    category: 'travel-hospitality',
+    contentLanguage: 'en',
+    title: { en: 'Caribbean Getaway', es: 'Escapada al Caribe' },
+    eyebrow: { en: 'Hospitality · Experience storytelling', es: 'Hospitalidad · Storytelling de experiencias' },
+    // Add the original Instagram Reel URL when available.
+    videoSrc: '/videos/caribbean-getaway.mp4',
+    poster: '/images/posters/caribbean-getaway.jpg',
+  },
     {
     slug: 'yuca-waffles',
+    category: 'food',
     title: {
       en: 'Yuca Waffles',
       es: 'Waffles de yuca'
@@ -36,6 +52,7 @@ export const portfolio: PortfolioItem[] = [
   },
   {
     slug: 'funche',
+    category: 'food',
     title: { en: 'Funche', es: 'Funche' },
     eyebrow: { en: 'Food · Organic integration', es: 'Food · Integración orgánica' },
     reelUrl: 'https://www.instagram.com/reel/DdNeCnpOL5I/',
@@ -44,6 +61,7 @@ export const portfolio: PortfolioItem[] = [
   },
   {
     slug: 'cooking-with-my-toddler',
+    category: 'motherhood-lifestyle',
     title: { en: 'Cooking with my toddler', es: 'Cocinando con mi toddler' },
     eyebrow: { en: 'Motherhood · Lifestyle', es: 'Maternidad · Lifestyle' },
     reelUrl: 'https://www.instagram.com/reel/DcufKbBu16b/',
@@ -52,6 +70,7 @@ export const portfolio: PortfolioItem[] = [
   },
   {
     slug: 'meal-prep',
+    category: 'food',
     title: { en: 'Meal Prep', es: 'Meal Prep' },
     eyebrow: { en: 'Food · Product placement', es: 'Food · Product placement' },
     reelUrl: 'https://www.instagram.com/reel/DdHNPSmu1KK/',
@@ -60,6 +79,7 @@ export const portfolio: PortfolioItem[] = [
   },
   {
     slug: 'toddler-travel',
+    category: 'travel-hospitality',
     title: { en: 'Toddler travel essentials', es: 'Esenciales de viaje con toddler' },
     eyebrow: { en: 'Motherhood · Everyday lifestyle', es: 'Maternidad · Vida cotidiana' },
     reelUrl: 'https://www.instagram.com/reel/Dcbn3NLxHX2/',

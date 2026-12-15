@@ -1,12 +1,39 @@
 ---
 import MediaCard from './MediaCard.astro';
+import type { PortfolioCategory, PortfolioItem } from '../data/portfolio';
+import { copy } from '../data/copy';
+interface Props { c: typeof copy.en | typeof copy.es; items: PortfolioItem[] }
 const { c, items } = Astro.props;
+const filters: ('all' | PortfolioCategory)[] = ['all', 'food', 'motherhood-lifestyle', 'travel-hospitality'];
 ---
-<section class="section shell work-section" id="work">
+<section class="section shell work-section" id="work" aria-labelledby="work-title">
   <div class="work-heading" data-reveal>
-    <p class="eyebrow">{c.work.eyebrow}</p>
+    <h2 id="work-title">{c.work.eyebrow}</h2>
+    <p>{c.work.sub}</p>
+  </div>
+  <div class="portfolio-filters" role="group" aria-label={c.lang === 'es' ? 'Filtrar trabajos' : 'Filter work'} hidden>
+    {filters.map(filter => <button type="button" data-filter={filter} aria-pressed={filter === 'all'}>{c.work.filters[filter]}</button>)}
   </div>
   <div class="portfolio-grid">
     {items.map((item) => <MediaCard item={item} lang={c.lang} originalLabel={c.work.original} />)}
   </div>
 </section>
+<script>
+  const section = document.querySelector('#work');
+  const controls = section?.querySelector<HTMLElement>('.portfolio-filters');
+  if (section && controls) {
+    const buttons = Array.from(controls.querySelectorAll<HTMLButtonElement>('button[data-filter]'));
+    const cards = Array.from(section.querySelectorAll<HTMLElement>('.portfolio-grid > .media-card'));
+    controls.hidden = false;
+    buttons.forEach(button => button.addEventListener('click', () => {
+      buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+      cards.forEach(card => {
+        const visible = button.dataset.filter === 'all' || card.dataset.category === button.dataset.filter;
+        if (!visible) card.querySelector('video')?.pause();
+        card.hidden = !visible;
+        card.classList.toggle('is-filtered-out', !visible);
+        if (visible) card.classList.add('is-visible');
+      });
+    }));
+  }
+</script>

@@ -12,7 +12,7 @@ export const copy = {
       cta: 'View selected work',
       note: 'real life, thoughtfully captured'
     },
-    work: { eyebrow: 'SELECTED WORK', sub: 'Food · Motherhood · Everyday Lifestyle', original: 'View original Reel' },
+    work: { eyebrow: 'Selected Work — Collaborations & Spec Samples', sub: 'Brand collaborations and independently created content samples.', filters: { all: 'All', food: 'Food', 'motherhood-lifestyle': 'Motherhood & Lifestyle', 'travel-hospitality': 'Travel & Hospitality' }, original: 'View original Reel' },
     performance: { eyebrow: 'ORGANIC PERFORMANCE · TOP-PERFORMING REEL', title: 'Storytelling that people shared.', original: 'View original Reel' },
     services: { eyebrow: 'WAYS WE CAN WORK TOGETHER', title: 'Brands that fit real life.', items: ['Brand Integrations', 'Sponsored Content', 'UGC & Brand Assets'] },
     about: {
@@ -45,7 +45,7 @@ export const copy = {
       cta: 'Ver trabajo seleccionado',
       note: 'vida real, contada con intención'
     },
-    work: { eyebrow: 'TRABAJO SELECCIONADO', sub: 'Food · Maternidad · Everyday Lifestyle', original: 'Ver Reel original' },
+    work: { eyebrow: 'Trabajos seleccionados — Colaboraciones y muestras creativas', sub: 'Colaboraciones con marcas y muestras de contenido creadas de forma independiente.', filters: { all: 'Todo', food: 'Comida', 'motherhood-lifestyle': 'Maternidad y lifestyle', 'travel-hospitality': 'Viajes y hospitalidad' }, original: 'Ver Reel original' },
     performance: { eyebrow: 'RENDIMIENTO ORGÁNICO · REEL DESTACADO', title: 'Una historia que la gente quiso compartir.', original: 'Ver Reel original' },
     services: { eyebrow: 'FORMAS DE COLABORAR', title: 'Marcas que encajan en la vida real.', items: ['Integraciones de marca', 'Contenido patrocinado', 'UGC & Brand Assets'] },
     about: {
