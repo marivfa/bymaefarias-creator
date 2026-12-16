@@ -14,7 +14,6 @@ const collaborationLabel = item.collaborationType === 'gifted'
     <div class={`media-frame media-frame-video ${hasPoster ? 'has-poster' : ''}`}>
       <video
         data-portfolio-video
-        muted={!item.contentLanguage}
         playsinline
         preload="metadata"
         poster={item.poster || undefined}
