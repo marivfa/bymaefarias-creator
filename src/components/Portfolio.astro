@@ -4,7 +4,7 @@ import type { PortfolioCategory, PortfolioItem } from '../data/portfolio';
 import { copy } from '../data/copy';
 interface Props { c: typeof copy.en | typeof copy.es; items: PortfolioItem[] }
 const { c, items } = Astro.props;
-const filters: ('all' | PortfolioCategory)[] = ['all', 'food', 'motherhood-lifestyle', 'travel-hospitality'];
+const filters: ('all' | PortfolioCategory)[] = ['all', 'food', 'motherhood-lifestyle', 'travel-hospitality', 'home-lifestyle'];
 ---
 <section class="section shell work-section" id="work" aria-labelledby="work-title">
   <div class="work-heading" data-reveal>
