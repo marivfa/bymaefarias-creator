@@ -1,4 +1,4 @@
-export type PortfolioCategory = 'food' | 'motherhood-lifestyle' | 'travel-hospitality';
+export type PortfolioCategory = 'food' | 'motherhood-lifestyle' | 'travel-hospitality' | 'home-lifestyle';
 
 export type PortfolioItem = {
   slug: string;
@@ -31,9 +31,18 @@ export const portfolio: PortfolioItem[] = [
     contentLanguage: 'en',
     title: { en: 'Caribbean Getaway', es: 'Escapada al Caribe' },
     eyebrow: { en: 'Hospitality · Experience storytelling', es: 'Hospitalidad · Storytelling de experiencias' },
-    // Add the original Instagram Reel URL when available.
     videoSrc: '/videos/caribbean-getaway.mp4',
     poster: '/images/posters/caribbean-getaway.jpg',
+  }
+  ,
+  {
+    slug: 'home-bedding',
+    category: 'home-lifestyle',
+    contentLanguage: 'en',
+    title: { en: 'Bedroom Reset', es: 'Bedroom Reset' },
+    eyebrow: { en: 'Product Styling · Lifestyle B-roll', es: 'Product Styling · Lifestyle B-roll' },
+    videoSrc: '/videos/home-bedding.mov',
+    poster: '/images/posters/home-bedding.jpeg',
   },
     {
     slug: 'yuca-waffles',
