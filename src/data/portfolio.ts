@@ -60,7 +60,7 @@ export const portfolio: PortfolioItem[] = [
     eyebrow: { en: 'Food · Recipe · B-roll', es: 'Comida · Receta · B-roll' },
     reelUrl: 'https://www.instagram.com/reel/Dg5Xl2WI9wM/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
     videoSrc: '/videos/plantains-chips.mov',
-    poster: '/images/posters/plantain-chips.jpeg',
+    poster: '/images/posters/plantains-chips.jpeg',
   },
   {
     slug: 'parfait-granola',
