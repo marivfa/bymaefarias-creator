@@ -1,4 +1,4 @@
-export type PortfolioCategory = 'food' | 'motherhood-lifestyle' | 'travel-hospitality' | 'home-lifestyle';
+export type PortfolioCategory = 'food' | 'motherhood-lifestyle' | 'travel-hospitality' | 'home-lifestyle' | 'beauty';
 
 export type PortfolioItem = {
   slug: string;
@@ -30,11 +30,20 @@ export const portfolio: PortfolioItem[] = [
     category: 'travel-hospitality',
     contentLanguage: 'en',
     title: { en: 'Caribbean Getaway', es: 'Escapada al Caribe' },
-    eyebrow: { en: 'Hospitality · Experience storytelling', es: 'Hospitalidad · Storytelling de experiencias' },
+    eyebrow: { en: 'Hospitality · Experience storytelling ', es: 'Hospitalidad · Storytelling de experiencias' },
     videoSrc: '/videos/caribbean-getaway.mp4',
     poster: '/images/posters/caribbean-getaway.jpg',
   }
   ,
+  {
+    slug: 'beauty-hairmask',
+    category: 'beauty',
+    contentLanguage: 'en',
+    title: { en: 'Hair Care Routine', es: 'Rutina para el cabello' },
+    eyebrow: { en: 'Talking Head · Product Demo', es: 'Talking Head · Product Demo' },
+    videoSrc: '/videos/beauty-hairmask.mov',
+    poster: '/images/posters/beauty-hairmask.jpeg',
+  },
   {
     slug: 'home-bedding',
     category: 'home-lifestyle',
